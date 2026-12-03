@@ -613,6 +613,7 @@ Please ensure your PR follows the existing format and includes:
 - Awesome Memory for Agents — [[repo]](https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents)
 - Awesome Multimodal Memory — [[repo]](https://github.com/patrick-tssn/Awesome-Multimodal-Memory)
 - Awesome LLM Robotics — [[repo]](https://github.com/GT-RIPL/Awesome-LLM-Robotics)
+- Awesome Embodied AI — [[repo]](https://github.com/fendouai/awesome-embodied-ai)
 
 ---
 
